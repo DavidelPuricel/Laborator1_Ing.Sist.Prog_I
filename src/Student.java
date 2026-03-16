@@ -13,6 +13,15 @@ public class Student {
         this.nume = nume;
         this.formatieDeStudiu = formatieDeStudiu;
     }
+    public String getPrenume() {
+        return prenume;
+    }
+    public String getNume() {
+        return nume;
+    }
+    public String getFormatieDeStudiu() {
+        return formatieDeStudiu;
+    }
     @Override
     public String toString(){
         return "Student: "+ nume + " " + prenume + "\n" + "Numarul Matricol: " + numarMatricol + "\n" + "Formatia de studiu: " + formatieDeStudiu;
