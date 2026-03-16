@@ -1,4 +1,5 @@
 import java.util.LinkedList;
+import java.util.Objects;
 import java.util.Queue;
 
 public class Student {
@@ -25,6 +26,17 @@ public class Student {
     @Override
     public String toString(){
         return "Student: "+ nume + " " + prenume + "\n" + "Numarul Matricol: " + numarMatricol + "\n" + "Formatia de studiu: " + formatieDeStudiu;
+    }
+    @Override
+    public boolean equals(Object o){
+        if(this == o) return true;
+        if(!(o instanceof Student)) return false;
+        Student student = (Student) o;
+        return prenume.equals(student.prenume)&&nume.equals(student.nume)&&formatieDeStudiu.equals(student.formatieDeStudiu);
+    }
+    @Override
+    public int hashCode(){
+        return Objects.hash(prenume, nume, formatieDeStudiu);
     }
 
 }

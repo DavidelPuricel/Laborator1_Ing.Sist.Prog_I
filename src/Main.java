@@ -1,9 +1,4 @@
-import java.util.List;
-import java.util.Random;
-import java.util.Collections;
-import java.util.ArrayList;
-import java.util.TreeSet;
-import java.util.Set;
+import java.util.*;
 
 public class Main{
     public boolean esteStudent(List<Student> lista, Student cautat){
@@ -29,15 +24,23 @@ public class Main{
         for(Student student : lista){
             System.out.println(student);
         }
-        Student cautat1 = new Student(120, "Alis", "Popa", "TI21/2");
-        Student cautat2 = new Student(112, "Maria", "Popa", "TI21/1");
+//        Student cautat1 = new Student(120, "Alis", "Popa", "TI21/2");
+//        Student cautat2 = new Student(112, "Maria", "Popa", "TI21/1");
+//
+//        Main aplicatie = new Main();
+//
+//        System.out.println("Student 1 exista: " + aplicatie.esteStudent(lista, cautat1));
+//        System.out.println("Student 2 exista: " + aplicatie.esteStudent(lista, cautat2));
 
-        Main aplicatie = new Main();
+        Set<Student> setStudenti = new HashSet<>();
+        setStudenti.addAll(lista);
 
-        System.out.println("Student 1 exista: " + aplicatie.esteStudent(lista, cautat1));
-        System.out.println("Student 2 exista: " + aplicatie.esteStudent(lista, cautat2));
-
-
+        Student cautat1 = new Student(120, "Alis", "Popa", "T21/2");
+        Student cautat2 = new Student(112, "Maria", "Popa", "TI21/2");
+        boolean prezent1 = setStudenti.contains(cautat1);
+        boolean prezent2 = setStudenti.contains(cautat2);
+        System.out.println("Studentul 1 este prezent: " + prezent1);
+        System.out.println("Studentul 2 este prezent: " + prezent2);
 
 
         List<Integer> x = new ArrayList();
